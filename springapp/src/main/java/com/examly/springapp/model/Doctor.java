@@ -73,6 +73,9 @@ public class Doctor {
     
     @Column(name = "user_id")
     private Long userId; 
+
+    
+
     
     @OneToMany(mappedBy = "doctor", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
     @JsonBackReference("appointment-doctor")
